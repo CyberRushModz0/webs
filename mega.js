@@ -1,19 +1,11 @@
-
-//_____ _    _ _      _    __  __ ____  
- // / ____| |  | | |    / \  |  \/  |  _ \ 
- //| (___ | |  | | |   / _ \ | |\/| | | | |
- // \___ \| |  | | |  / ___ \| |  | | |_| |
- // ____) | |__| | |_/ /   \ \_|  |_|____/ 
- //|_____/ \____/|_____/     \_\          
- 
-//             S U L A - M D
+//             R A S H U - M D
 
 import * as mega from 'megajs';
 
 // Mega authentication credentials
 const auth = {
-    email: 'sulakshamadara4@gmail.com', // Replace with your Mega email
-    password: 'Sulakshamd011222@ms', // Replace with your Mega password
+    email: 'ryanbaartman12@gmail.com', // Replace with your Mega email
+    password: 'T3fT3Td:S4U.GjL', // Replace with your Mega password
     userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.135 Safari/537.36 Edge/12.246'
 };
 
