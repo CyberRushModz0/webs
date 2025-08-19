@@ -4,8 +4,8 @@ import * as mega from 'megajs';
 
 // Mega authentication credentials
 const auth = {
-    email: 'ryanbaartman12@gmail.com', // Replace with your Mega email
-    password: 'T3fT3Td:S4U.GjL', // Replace with your Mega password
+    email: 'nipunrashu1@gmail.com', // Replace with your Mega email
+    password: 'Rashu#1234567890', // Replace with your Mega password
     userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.135 Safari/537.36 Edge/12.246'
 };
 
